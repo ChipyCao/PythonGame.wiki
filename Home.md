@@ -5,6 +5,7 @@
 - At that point, he has to roam through the 6 different maps in order to find a way to win the game:
 <a href="https://imgur.com/mPnrVxl"><img src="https://i.imgur.com/mPnrVxl.png" title="source: imgur.com" /></a>
 - By first entering the northside castle, the player will find an NPC who gives him the quest that he needs to complete in order to win the game.
+
 <a href="https://imgur.com/ERsDnJq"><img src="https://i.imgur.com/ERsDnJq.png" title="source: imgur.com" /></a>
 # How the code works:
 - Game engine:
