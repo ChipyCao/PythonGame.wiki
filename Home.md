@@ -30,5 +30,4 @@ For its arguments, we see it has a collision_handler (this is the one who tells 
 # The "update" Function
 
 <a href="https://imgur.com/9J0IzZt"><img src="https://i.imgur.com/9J0IzZt.png" title="source: imgur.com" /></a>
-
 <a href="https://imgur.com/xF1NehG"><img src="https://i.imgur.com/xF1NehG.png" title="source: imgur.com" /></a>
