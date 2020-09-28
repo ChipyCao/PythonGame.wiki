@@ -13,7 +13,7 @@
  For this project, I used an open source framework called Cocos2D which utilizes Python 3.7
 ###  Map editor:
 To create the maps, I used a map editor called Tiled, which makes it a lot easier to implement maps, and to add colliders to our python game.
-### - The main menu: 
+# The main menu: 
 
 <a href="https://imgur.com/nDRuT2w"><img src="https://i.imgur.com/nDRuT2w.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/TR6DZ0t"><img src="https://i.imgur.com/TR6DZ0t.png" title="source: imgur.com" /></a>
