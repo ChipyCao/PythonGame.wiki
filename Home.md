@@ -1,5 +1,5 @@
 # Welcome to the PythonGame wiki!
-## Video Presentation: https://www.youtube.com/watch?v=r0EnrH0K0EY&feature=youtu.be&ab_channel=-Chipy
+
 <a href="https://imgur.com/r1v9zCi"><img src="https://i.imgur.com/r1v9zCi.png" title="source: imgur.com" /></a>
 # Game Design
 ###  At the beginning of the game, the payer starts his adventure in the middle of a city. 
@@ -32,3 +32,4 @@ For its arguments, we see it has a collision_handler (this is the one who tells 
 
 <a href="https://imgur.com/9J0IzZt"><img src="https://i.imgur.com/9J0IzZt.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/xF1NehG"><img src="https://i.imgur.com/xF1NehG.png" title="source: imgur.com" /></a>
+## Video Presentation: https://www.youtube.com/watch?v=r0EnrH0K0EY&feature=youtu.be&ab_channel=-Chipy
