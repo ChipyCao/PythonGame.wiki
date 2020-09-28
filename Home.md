@@ -20,6 +20,7 @@ To create the maps, I used a map editor called Tiled, which makes it a lot easie
 - The Player class is a Sprite type , and is used for the main player.
 
 <a href="https://imgur.com/zTSdr4q"><img src="https://i.imgur.com/zTSdr4q.png" title="source: imgur.com" /></a>
+
 For its arguments, we see it has a collision_handler (this is the one who tells it where it can and can not move on each map) and a variable ’a’. We use ’a’ as an indicator  of where the player’s possition must be set on the current map.
 1->Left side
 2->Bottom side
